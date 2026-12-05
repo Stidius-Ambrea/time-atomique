@@ -1,8 +1,8 @@
 {
   "tz": "Europe/Paris",
-  "avg_utc_iso": "2026-12-05T12:32:36.250Z",
-  "now_iso": "2026-12-05T13:32:36+01:00",
-  "now_unix_ms": 1796473956250,
+  "avg_utc_iso": "2026-12-05T20:51:19.000Z",
+  "now_iso": "2026-12-05T21:51:19+01:00",
+  "now_unix_ms": 1796503879000,
   "sources": [
     {
       "name": "quelle-heure-est-il.com",
@@ -13,28 +13,28 @@
     {
       "name": "time.is",
       "url": "https://time.is/Paris",
-      "date": "Sat, 05 Dec 2026 12:32:36 GMT",
-      "unix_ms": 1796473956000
+      "date": "Sat, 05 Dec 2026 20:51:19 GMT",
+      "unix_ms": 1796503879000
     },
     {
       "name": "timeanddate.com",
       "url": "https://www.timeanddate.com/worldclock/france/paris",
-      "date": "Sat, 05 Dec 2026 12:32:36 GMT",
-      "unix_ms": 1796473956000
+      "date": "Sat, 05 Dec 2026 20:51:19 GMT",
+      "unix_ms": 1796503879000
     },
     {
       "name": "google.fr",
       "url": "https://www.google.fr",
-      "date": "Sat, 05 Dec 2026 12:32:36 GMT",
-      "unix_ms": 1796473956000
+      "date": "Sat, 05 Dec 2026 20:51:19 GMT",
+      "unix_ms": 1796503879000
     },
     {
       "name": "cloudflare.com",
       "url": "https://www.cloudflare.com",
-      "date": "Sat, 05 Dec 2026 12:32:37 GMT",
-      "unix_ms": 1796473957000
+      "date": "Sat, 05 Dec 2026 20:51:19 GMT",
+      "unix_ms": 1796503879000
     }
   ],
-  "delta_between_sources_ms": 750,
+  "delta_between_sources_ms": 0,
   "status": "ok"
 }
