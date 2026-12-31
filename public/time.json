@@ -1,8 +1,8 @@
 {
   "tz": "Europe/Paris",
-  "avg_utc_iso": "2026-12-31T18:00:17.500Z",
-  "now_iso": "2026-12-31T19:00:17+01:00",
-  "now_unix_ms": 1798740017500,
+  "avg_utc_iso": "2026-12-31T23:26:29.750Z",
+  "now_iso": "2027-01-01T24:26:29-NaN:NaN",
+  "now_unix_ms": 1798759589750,
   "sources": [
     {
       "name": "quelle-heure-est-il.com",
@@ -13,28 +13,28 @@
     {
       "name": "time.is",
       "url": "https://time.is/Paris",
-      "date": "Thu, 31 Dec 2026 18:00:17 GMT",
-      "unix_ms": 1798740017000
+      "date": "Thu, 31 Dec 2026 23:26:29 GMT",
+      "unix_ms": 1798759589000
     },
     {
       "name": "timeanddate.com",
       "url": "https://www.timeanddate.com/worldclock/france/paris",
-      "date": "Thu, 31 Dec 2026 18:00:17 GMT",
-      "unix_ms": 1798740017000
+      "date": "Thu, 31 Dec 2026 23:26:30 GMT",
+      "unix_ms": 1798759590000
     },
     {
       "name": "google.fr",
       "url": "https://www.google.fr",
-      "date": "Thu, 31 Dec 2026 18:00:18 GMT",
-      "unix_ms": 1798740018000
+      "date": "Thu, 31 Dec 2026 23:26:30 GMT",
+      "unix_ms": 1798759590000
     },
     {
       "name": "cloudflare.com",
       "url": "https://www.cloudflare.com",
-      "date": "Thu, 31 Dec 2026 18:00:18 GMT",
-      "unix_ms": 1798740018000
+      "date": "Thu, 31 Dec 2026 23:26:30 GMT",
+      "unix_ms": 1798759590000
     }
   ],
-  "delta_between_sources_ms": 500,
+  "delta_between_sources_ms": 750,
   "status": "ok"
 }
