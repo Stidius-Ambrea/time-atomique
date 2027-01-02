@@ -1,8 +1,8 @@
 {
   "tz": "Europe/Paris",
-  "avg_utc_iso": "2027-01-01T20:23:06.750Z",
-  "now_iso": "2027-01-01T21:23:06+01:00",
-  "now_unix_ms": 1798834986750,
+  "avg_utc_iso": "2027-01-02T01:25:42.500Z",
+  "now_iso": "2027-01-02T02:25:42+01:00",
+  "now_unix_ms": 1798853142500,
   "sources": [
     {
       "name": "quelle-heure-est-il.com",
@@ -13,28 +13,28 @@
     {
       "name": "time.is",
       "url": "https://time.is/Paris",
-      "date": "Fri, 01 Jan 2027 20:23:06 GMT",
-      "unix_ms": 1798834986000
+      "date": "Sat, 02 Jan 2027 01:25:41 GMT",
+      "unix_ms": 1798853141000
     },
     {
       "name": "timeanddate.com",
       "url": "https://www.timeanddate.com/worldclock/france/paris",
-      "date": "Fri, 01 Jan 2027 20:23:07 GMT",
-      "unix_ms": 1798834987000
+      "date": "Sat, 02 Jan 2027 01:25:43 GMT",
+      "unix_ms": 1798853143000
     },
     {
       "name": "google.fr",
       "url": "https://www.google.fr",
-      "date": "Fri, 01 Jan 2027 20:23:07 GMT",
-      "unix_ms": 1798834987000
+      "date": "Sat, 02 Jan 2027 01:25:43 GMT",
+      "unix_ms": 1798853143000
     },
     {
       "name": "cloudflare.com",
       "url": "https://www.cloudflare.com",
-      "date": "Fri, 01 Jan 2027 20:23:07 GMT",
-      "unix_ms": 1798834987000
+      "date": "Sat, 02 Jan 2027 01:25:43 GMT",
+      "unix_ms": 1798853143000
     }
   ],
-  "delta_between_sources_ms": 750,
+  "delta_between_sources_ms": 1500,
   "status": "ok"
 }
